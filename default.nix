@@ -13,8 +13,8 @@ final: prev:
           assure                  = self.callPackage ./assure.nix { };
           mmry                    = self.callPackage ./mmry.nix { };
           embd                    = self.callPackage ./embd.nix { inherit (self) is-instance assure mmry; };
-          kern                    = self.callPackage ./kern.nix { inherit (self) assure mmry; };
-          wnix                    = self.callPackage ./wnix.nix { inherit (self) is-instance assure mmry embd kern; };
+          #kern                    = self.callPackage ./kern.nix { inherit (self) assure mmry; };
+          #wnix                    = self.callPackage ./wnix.nix { inherit (self) is-instance assure mmry embd kern; };
           python-bin              = self.callPackage ./python-bin.nix { inherit (self) python-cowsay; };
           webfs                   = self.callPackage ./webfs.nix { inherit (self) mmry; };
 
